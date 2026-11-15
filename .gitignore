@@ -4,7 +4,7 @@
 DerivedData/
 *.xcodeproj
 
-# installer/build_app.sh output: .app bundle, DMG, pkg, iconset
+# Local packaging output (.app bundle, DMG, pkg, iconset); PR #1 build_wm.sh uses .dist/wm
 .dist/
 
 # Python
